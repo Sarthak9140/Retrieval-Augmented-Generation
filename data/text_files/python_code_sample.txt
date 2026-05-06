@@ -1,0 +1,65 @@
+python code sample
+    # Python Sample Program
+# Covers: variables, input, conditions, loops, functions, list, dictionary
+
+# Function to greet user
+def greet_user(name):
+    return ! Welcome to Python practice."
+
+# Function to check even or odd
+def check_number(num):
+    if num % 2 == 0:
+        return "Even number"
+    else:
+        return "Odd number"
+
+# Function to calculate sum of list
+def calculate_sum(numbers):
+    total = 0
+    for num in numbers:
+        total += num
+    return total
+
+# Main program starts here
+print("----- Python Sample Program -----")
+
+# User input
+name = input("Enter your name: ")
+print(greet_user(name))
+
+# Number check
+number = int(input("Enter a number: "))
+print("Result:", check_number(number))
+
+# List example
+numbers = [10, 20, 30, 40, 50]
+print("Numbers list:", numbers)
+
+# Loop through list
+print("Looping through numbers:")
+for num in numbers:
+    print(num)
+
+# Sum of list
+print("Sum of numbers:", calculate_sum(numbers))
+
+# Dictionary example
+student = {
+    "name": name,
+    "age": 22,
+    "course": "AI Engineering"
+}
+
+
+
+# While loop example
+count = 0
+print("While loop example:")
+while count < 3:
+    print("Count is:", count)
+    count += 1
+
+print("Program finished successfully!")
+
+
+    
